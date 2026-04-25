@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# CSV 评估结果
+evaluate_*.csv
+predict_*.csv
+
+# 历史版本
+_archive/
+
+# 优化文档
+OPTIMIZATION.md
+
+# 环境配置
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
